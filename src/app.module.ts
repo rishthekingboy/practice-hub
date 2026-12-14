@@ -6,6 +6,7 @@ import { AuthModule } from './auth/auth.module.js';
 import { UserService } from './user/user.service.js';
 import { UserModule } from './user/user.module.js';
 import { MongooseModule } from '@nestjs/mongoose';
+import { CourseModule } from './course/course.module.js';
 
 @Module({
   imports: [
@@ -21,6 +22,7 @@ import { MongooseModule } from '@nestjs/mongoose';
     }),
     AuthModule,
     UserModule,
+    CourseModule,
   ],
   controllers: [AppController],
   providers: [AppService],

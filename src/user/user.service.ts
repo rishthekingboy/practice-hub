@@ -39,4 +39,9 @@ export class UserService {
   async findUserByEmail(email: string) {
     return this.userModel.findOne({ email }).exec();
   }
+
+  async getUserById(id: string) {
+    const user = await this.userModel.findById(id).exec();
+    return user;
+  }
 }
